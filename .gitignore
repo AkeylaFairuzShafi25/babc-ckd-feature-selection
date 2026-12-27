@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset
+ckd-dataset-v2.csv
+
+# Generated files
+.DS_Store
+Thumbs.db
