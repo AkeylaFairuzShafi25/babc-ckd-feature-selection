@@ -104,6 +104,12 @@ For each outer fold, the notebook searches for feature masks on the outer traini
 
 Binary ABC reduced the feature set from 25 features to an average of 4.8 features, approximately an **80% reduction**. The selected-feature model showed higher mean accuracy, recall, and F1-score in this experiment. These differences are reported as tendencies; **statistical significance was not tested**.
 
+### Visual Comparison
+
+![Nested 5-Fold Evaluation](assets/nested_cv_comparison.svg)
+
+*Figure: Mean accuracy, recall, and F1-score ± standard deviation across five outer folds. BABC reduces the average number of selected features from 25 to 4.8.*
+
 ### Features most consistently selected
 
 | Feature | Number of outer folds selected |
